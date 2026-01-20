@@ -1,8 +1,9 @@
 import axios from 'axios'
 import { jwtDecode } from 'jwt-decode'
+const SERVER_URL = import.meta.env.VITE_SERVER_URL;
 
 const api = axios.create({
-    baseURL: `${process.env.SERVER_URL}/api`,
+    baseURL: `${SERVER_URL}/api`,
     withCredentials: true
 })
 
